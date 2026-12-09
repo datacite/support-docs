@@ -18,10 +18,10 @@ To improve the efficiency and performance of our services while bringing clarity
 
 Note that citations, views, and downloads in DataCite Commons and the DataCite REST API will continue to be gathered, counted, and represented in these services without adjustment or interruption. Learn more about [citations](doc:citations-and-references) and [usage](doc:views-and-downloads) in DataCite services.
 
-These changes will take effect in Q3 and Q4 2026:
+These changes will take effect in Q3 and Q1 2027:
 
 - In Q3 2026, we will _stop ingesting new events_ to Event Data that are no longer in scope (as defined below).
-- In Q4 2026, we will _remove previously generated events_ from Event Data that are no longer in scope.
+- In Q1 2027, we will _remove previously generated events_ from Event Data that are no longer in scope.
 
 ## What data will remain in scope for Event Data?
 
